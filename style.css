@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin:20px 0px;
+    padding:20px 0px;
+    align-content:center;
+    flex-direction: column;
+    background-color: rgb(27, 27, 26);
+}
+.card
+{
+    min-width:300px;
+    min-height:300px;
+    background:linear-gradient(to bottom,#c5edf4,#f5d6e5,#d7daf2);
+    border-radius: 10px;
+    box-shadow: 5px 2px gray;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+p{
+    color:black;
+    font-size: 25px;
+    font-weight: bold;
+}
+i::before{
+    content:"- ";
+    color:rgb(180, 176, 176)
+}
+i{
+    color:gray;
+}
+button{
+padding:10px 20px 10px 20px;
+margin:5px;
+width:190px;
+border:none;
+color:black;
+font-weight: bold;
+font-size: 20px;
+border-radius: 10px;
+background-color: cornsilk;
+box-shadow: 2px 4px 2px gray;
+}
+
+button:hover {
+    cursor: pointer;             
+    transform: scale(1.05);      
+    background-color: #f0e3c7;   
+    transition: 0.3s;            
+}
+button:disabled {
+    opacity: 0.6;         
+    cursor: not-allowed;  
+    transform: none;    
+}
+
+
+.mine
+{
+    animation:fadeIn 1s ease-in forwards;
+}
+@keyframes fadeIn{
+    from{ 
+        opacity:0;
+    }
+    to
+    {
+        opacity:1;
+    }
+}
